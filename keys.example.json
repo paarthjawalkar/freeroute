@@ -32,6 +32,19 @@
       ],
       "priority": 3,
       "get_key_at": "https://openrouter.ai/settings/keys (free tier, no card; models ending in :free)"
+    },
+    {
+      "name": "vaaya",
+      "base_url": "https://vaaya.ai/api/llm/v1",
+      "api_key": "PASTE_YOUR_VAAYA_KEY",
+      "models": [
+        "vaaya/free",
+        "deepseek/deepseek-v4.1-flash:free",
+        "openai/gpt-oss-120b:free",
+        "google/gemma-4-26b-a4b-it:free"
+      ],
+      "priority": 4,
+      "get_key_at": "https://vaaya.ai/free-llm-api (free, no card; one key per GitHub account at least 90 days old)"
     }
   ]
 }

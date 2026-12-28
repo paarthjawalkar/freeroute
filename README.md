@@ -51,13 +51,14 @@ Any always-on free Python host works (a free VPS tier, Railway/Fly trial,
 a Raspberry Pi, an old phone running Termux with `termux-wake-lock`).
 It is a single file with no build step.
 
-## Get free keys (no card needed, as of Oct 2026)
+## Get free keys (no card needed, as of Dec 2026)
 
 | Provider | Where | Free tier |
 |---|---|---|
 | Google AI Studio (Gemini) | aistudio.google.com/apikey | gemini-3.5-flash etc., per-day caps |
 | Groq | console.groq.com/keys | qwen3.8-27b, gpt-oss-120b, ~30 req/min |
 | OpenRouter | openrouter.ai/settings/keys | models ending in `:free`, ~50 req/day |
+| Vaaya | vaaya.ai/free-llm-api | DeepSeek V4.1 Flash, GPT-OSS 120B/20B, Gemma 4 26B; 200k tokens/day, no card |
 
 ## How failover works
 
