@@ -45,6 +45,16 @@
       ],
       "priority": 4,
       "get_key_at": "https://vaaya.ai/free-llm-api (free, no card; one key per GitHub account at least 90 days old)"
+    },
+    {
+      "name": "arka",
+      "base_url": "https://api.builditomi.com/v1",
+      "api_key": "PASTE_YOUR_ARKA_KEY",
+      "models": [
+        "arka-1.3-max"
+      ],
+      "priority": 5,
+      "get_key_at": "https://arka.builditomi.com/signup (10M free tokens once, no card, no expiry)"
     }
   ]
 }

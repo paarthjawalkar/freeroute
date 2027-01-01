@@ -59,6 +59,7 @@ It is a single file with no build step.
 | Groq | console.groq.com/keys | qwen3.8-27b, gpt-oss-120b, ~30 req/min |
 | OpenRouter | openrouter.ai/settings/keys | models ending in `:free`, ~50 req/day |
 | Vaaya | vaaya.ai/free-llm-api | DeepSeek V4.1 Flash, GPT-OSS 120B/20B, Gemma 4 26B; 200k tokens/day, no card |
+| Arka (BuildItOmi) | arka.builditomi.com/signup | Arka 1.3 Max; 10M tokens once, no card, no expiry, no rate limit |
 
 ## How failover works
 
